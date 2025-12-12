@@ -1,0 +1,319 @@
+    Agrupacion Pio X
+	Agrupacion Multifamiliar Villa Emilia
+	Tintal Norte
+	Santa Paz-santa Elvira
+	Alferez Real
+	Vereda El Tintal
+	Americas Central
+	Americas Occidental I, II Y III Etapa
+	Antiguo Hipodromo De Techo II Etapa
+	Calandaima
+	Urbanizacion Unir Uno
+	Carvajal II Sector
+	Centroamericas
+	Conjunto Residencial Prados De Castilla I, II Y
+	Ciudad Kennedy
+	Galan
+	Conjunto Res. El Rincon De Mandalay
+	Osorio
+	Floresta Sur
+	Santa Fe Del Tintal
+	Fundadores
+	Tintala
+	Glorieta De Las Americas
+	Hipotecho
+	Igualdad I Sector
+	Corabastos
+	Amparo Cañizares
+	Igualdad II Sector
+	Chucua De La Vaca
+	La Floresta
+	El Amparo
+	La Igualdad
+	El Llanito
+	La Llanura
+	El Olivo
+	La Llanura Manzana P
+	El Portal De Patio Bonito
+	Las Americas
+	El Saucedal
+	Las Americas Sector Galan
+	La Concordia
+	Los Sauces
+	La Esperanza
+	Mandalay Etapa A Sector II
+	La Maria
+	Mandalay I Sector
+	Llano Grande
+	Marsella III Sector
+	Maria Paz
+	Multifamiliares Villa Adriana Mz. H
+	Pinar Del Rio
+	Nueva Marsella I, II Y III Sector
+	Pinar Del Rio II
+	Provivienda Oriental
+	San Carlos
+	Santa Rosa De Carvajal
+	Villa De La Loma
+	Urb. Los Laureles
+	Villa De La Loma II Sector Mz.31 Y 32
+	Villa Adriana
+	Villa De La Torre
+	Villa Claudia
+	Villa Emilia, Amparo II Sector
+	Villa Nelly
+	Villa Nelly - Los Alisos
+	Carvajal
+	Agrupacion De Vivienda Talavera
+	Vista Hermosa
+	Alq. De La Fragua Sect. El Paraiso
+	Alquerias De La Fragua
+	Alquerias De La Fragua Villa Nueva
+	Alquerias De La Fragua, Sec. Santa Yolanda
+	Gran Britalia
+	Alfonso Lopez Michelsen
+	Bombay
+	Britalita
+	Carimagua I Sector
+	Calarca
+	Calarca II
+	Carvajal Osorio
+	Casa Blanca Sur
+	Carvajal Techo I Sector
+	Class
+	Condado El Rey
+	El Almenar
+	Delicias
+	El Carmelo
+	Desarrollo Nueva York
+	El Pencil
+	El Progreso I Y II Sector
+	El Triangulo
+	Pastranita I Sector
+	Floralia I Y II Sector
+	Santa Maria De Kennedy
+	Gerona
+	Vegas De Santa Ana
+	Guadalupe
+	Villa Andrea
+	La Campiña
+	Villa Anita
+	La Chucua
+	Villa Clemencia Sector Villa Grata
+	Las Torres
+	Los Cristales
+	Villa Zarzamora
+	Lucerna
+	Villas De Kennedy
+	Milenta II Y III Sector
+	Multifamiliar Carimagua
+	Nueva York
+	Patio Bonito
+	Altamar
+	Provivienda
+	Avenida Cundinamarca
+	Provivienda Occidental
+	Barranquillita
+	Salvador Allende
+	Bellavista
+	San Andres
+	Campo Hermoso
+	San Andres II Sector
+	Ciudad De Cali
+	Super Manzana 6a
+	Ciudad Galan
+	Tayrona Comercial
+	Ciudad Granada
+	Urb. Nueva Delicias
+	Dindalito
+	Urb. Renania
+	El Paraiso
+	Urbanizacion Carvajal
+	El Patio III Sector
+	Urbanizacion Las Delicias
+	El Rosario
+	Valencia La Chucua
+	El Rosario III
+	Villa Nueva
+	El Triunfo
+	Horizonte Occidente
+	Castilla
+	Aloha Sector Norte
+	Jazmin Occidental
+	Agrupacion De Vivienda Pio XII
+	La Rivera
+	Andalucia
+	La Rivera II Sector
+	Andalucia II Sector
+	Las Acacias
+	Bavaria Techo II Sector ,I Y II Etapa
+	Las Brisas
+	Bosques De Castilla
+	Las Palmeras
+	Ciudad Don Bosco
+	Las Palmitas
+	Ciudad Favidi
+	Las Vegas
+	Ciudad Techo 1
+	Los Almendros
+	El Castillo
+	Nueva Esperanza
+	El Condado De La Paz
+	Parques Del Tintal
+	El Portal De Las Americas
+	Patio Bonito I
+	El Rincon De Castilla
+	Patio Bonito II Sector
+	El Rincon De Los Angeles
+	Puente La Vega
+	El Tintal
+	San Dionisio
+	El Vergel
+	San Marino
+	El Vergel Lote 4
+	Santa Monica
+	El Vergel Occidental
+	Sector II Altamar
+	Lagos De Castilla
+	Sumapaz
+	Las Dos Avenidas I Etapa
+	Tayrona
+	Las Dos Avenidas II Etapa
+	Tintalito
+	Monterrey
+	Tintalito II
+	Multifamiliares El Ferrol
+	Tocarema
+	Nuestra Señora De La Paz
+	Urbanizacion Dindalito I Etapa
+	Villa Alexandra
+	Oviedo
+	Villa Andres
+	Pio XII
+	Villa Hermosa
+	San Jose Occidental
+	Villa Mendoza
+	San Juan Del Castillo
+	Santa Catalina Sector I Y II
+	Santa Cecilia
+	Las Margaritas
+	Urb. Castilla
+	Osorio XI
+	Urb. Castilla Los Madriles
+	Osorio XII
+	Urbanizacion Bavaria
+	Urbanizacion Castilla La Nueva
+	Urbanizacion Castilla Los Mandriles
+	Bavaria
+	Aloha
+	Urbanizacion Castilla Real
+	Alsacia
+	Urbanizacion Castilla Reservado
+	Aticos De Las Americas
+	Urbanizacion Catania
+	Cooperativa De Suboficiales
+	Urbanizacion Catania Castilla
+	Urbanizacion Pio XII
+	Los Pinos De Marsella
+	Lucitania
+	Valladolid
+	Marsella
+	Villa Alsacia
+	Marsella Sector Norte I Y II Etapa
+	Villa Castilla
+	Multifamiliares La Paz El Ferrol
+	Villa Galante
+	Villa Liliana
+	Villa Mariana
+	Unidad Oviedo
+	Vision De Colombia
+	Kennedy Central
+	Abraham Lincoln
+	Agrup. Francisco Jose De Caldas.
+	Agrupacion De Vivienda El Paraiso
+	Casa Blanca I Etapa
+	Casa Blanca II Etapa
+	Centro Civico Ciudad Kennedy
+	Ciudad Kennedy Central
+	Ciudad Kennedy Norte
+	Ciudad Kennedy Occidental
+	Ciudad Kennedy Oriental
+	Ciudad Kennedy Super Mz. 10
+	Ciudad Kennedy Super Mz. 13
+	Ciudad Kennedy Sur
+	Conjunto Residencia Manuel Mejia
+	El Descanso
+	Kennedy Norte Super Mz.11
+	Kennedy Occidental Mz. 14
+	Kennedy Occidental Mz.15
+	Kennedy Oriental Super Mz.7
+	Kennedy Oriental Super Mz. 3
+	Kennedy Oriental Super Mz. 6
+	Kennedy Oriental Super Mz.2
+	Kennedy Oriental Super Mz.5
+	Kennedy Supermanzana I
+	La Giraldilla
+	La Giraldilla II
+	Miraflores Kennedy
+	Multifamiliar Techo
+	Nuevo Kennedy
+	Nvo. Kennedy El Descanso
+	Onasis
+	Pastrana
+	Supermanzana 16
+	Supermanzana 9b
+	Techo
+	Unidad Residencial Ayacucho 2 S.mz
+	Urb. Kennedy Super Mz.8
+	Urb. Mandalay Etapa C Zona 73
+	Urbanizacion Arbolete Casablanca
+	Urbanizacion Banderas
+	Urbanizacion Experimental Kennedy
+	Urbanizacion Sinai
+	Timiza
+	Acip
+	Alameda De Timiza
+	Alfonso Montaña
+	Berlin
+	Boita
+	Boita I Sector
+	Boita II Sector
+	Casa Loma
+	Catalina
+	Catalina II
+	El Comité
+	El Jordan
+	El Jordan II Y III
+	El Palenque
+	El Porvenir II Sector
+	El Porvenir Mz. A
+	El Rubi
+	Jacqueline
+	Juan Pablo I
+	La Cecilia
+	La Unidad
+	Lago Timiza I Y II Etapa
+	Las Luces
+	Morabia II
+	Nueva Timiza
+	Nuevo Timiza
+	Onassis
+	Pastranita II Sector
+	Perpetuo Socorro
+	Perpetuo Socorro II
+	Prados De Kennedy
+	Renania Urapanes
+	Roma
+	Roma II
+	Sagrado Corazon
+	San Martin De Porres
+	Santa Catalina
+	Tonoli
+	Tundama
+	Urb. Bertha Hernandez De Ospina
+	Urb. Catalina
+	Urbanizacion El Parque
+	Urbanizacion Santa Luisa
+	Vasconia II
+	Villa De Los Sauces
+	Villa Rica

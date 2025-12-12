@@ -1,0 +1,716 @@
+[
+  {
+    "nombre": "Centro Comercial 93",
+    "direccion": "Carrera 15 # 93 - 60",
+    "localidad": "Chapinero",
+    "lat": 4.6572183,
+    "lon": -74.0464327,
+    "id": "C1",
+    "acepta": [
+      "Plástico",
+      "Pilas y Baterías",
+      "Bombillas y Luminarias",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Medicamentos Vencidos"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Centro Mayor",
+    "direccion": "Av. NQS con 38A Sur",
+    "localidad": "Antonio Nariño",
+    "lat": 4.5901292,
+    "lon": -74.1243141,
+    "id": "C2",
+    "acepta": [
+      "Aceite de Cocina Usado",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Pilas y Baterías",
+      "Envases de Insecticidas",
+      "Bombillas y Luminarias",
+      "Plástico"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Hayuelos",
+    "direccion": "Avenida Ciudad de Cali con Avenida Ferrocarril - Calle 20 No 82 - 52",
+    "localidad": "Fontibón",
+    "lat": 4.6637872,
+    "lon": -74.13022859981577,
+    "id": "C3",
+    "acepta": [
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Pilas y Baterías",
+      "Envases de Insecticidas",
+      "Bombillas y Luminarias",
+      "Plástico",
+      "Medicamentos Vencidos",
+      "Tetra Pak",
+      "Textiles",
+      "Papel y Cartón",
+      "Plástico",
+      "Metales",
+      "Vidrio",
+      "Metales"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Plaza de las Américas",
+    "direccion": "Transversal 71d No 6 - 94 Sur",
+    "localidad": "Kennedy",
+    "lat": 4.6191423,
+    "lon": -74.13519114429585,
+    "id": "C4",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Varios Aprovechables",
+      "Pilas y Baterías",
+      "Bombillas y Luminarias",
+      "Plástico",
+      "Envases de Insecticidas",
+      "Aceite de Cocina Usado",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Titán Plaza",
+    "direccion": "Carrera 72 N° 80-94, Av. Calle 80 # 80-94 - Piso 1 Titan Drive",
+    "localidad": "Engativá",
+    "lat": 4.6960188,
+    "lon": -74.08654,
+    "id": "C5",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Unicentro de Occidente",
+    "direccion": "Carrera 111A No. 86 - 74",
+    "localidad": "Engativá",
+    "lat": 4.72393465,
+    "lon": -74.13679232461377,
+    "id": "C6",
+    "acepta": []
+  },
+  {
+    "nombre": "Centro Comercial UNILAGO",
+    "direccion": "Carrera 15 No. 78-33",
+    "localidad": "Chapinero",
+    "lat": 4.6572183,
+    "lon": -74.0464327,
+    "id": "C7",
+    "acepta": [
+      "Varios Aprovechables",
+      "Orgánicos de Comida",
+      "Aceite de Cocina Usado"
+    ]
+  },
+  {
+    "nombre": "Dile Tunjuelito",
+    "direccion": "Calle 48B Sur No. 27-80",
+    "localidad": "Tunjuelito",
+    "lat": 4.5728957,
+    "lon": -74.1343045,
+    "id": "C8",
+    "acepta": [
+      "Varios Aprovechables",
+      "Residuos Sanitarios",
+      "Residuos Voluminosos"
+    ]
+  },
+  {
+    "nombre": "Gaseosa LUX",
+    "direccion": "Calle 5C # 53D-12",
+    "localidad": "Puente Aranda",
+    "lat": 4.6147784,
+    "lon": -74.1145812,
+    "id": "C9",
+    "acepta": [
+      "Peligrosos Varios",
+      "No Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "General Motors Colmotores",
+    "direccion": "Av. Boyacá Calle 56a No. 33-53 Sur",
+    "localidad": "Tunjuelito",
+    "lat": 4.58972485,
+    "lon": -74.13173548455377,
+    "id": "C10",
+    "acepta": [
+      "Peligrosos Varios",
+      "No Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "INDUSEL",
+    "direccion": "Autopista (AC 57R) Sur No. 67-59",
+    "localidad": "Ciudad Bolívar",
+    "lat": 4.5658158,
+    "lon": -74.1617918,
+    "id": "C11",
+    "acepta": [
+      "Residuos Domésticos",
+      "Residuos Industriales",
+      "Residuos Agrícolas",
+      "Residuos Comerciales",
+      "Residuos de Construcción",
+      "Residuos Sanitarios"
+    ]
+  },
+  {
+    "nombre": "MEXICHEM - PAVCO",
+    "direccion": "Autopista Sur No. 71 - 75",
+    "localidad": "Ciudad Bolívar",
+    "lat": 4.5658158,
+    "lon": -74.1617918,
+    "id": "C12",
+    "acepta": []
+  },
+  {
+    "nombre": "RCN",
+    "direccion": "Calle 9 No. 65 - 92",
+    "localidad": "Puente Aranda",
+    "lat": 4.6301231000000005,
+    "lon": -74.11978319532872,
+    "id": "C13",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "Secretaría de Educación",
+    "direccion": "Avenida Calle 26 No. 66 - 63 Bloque B Oficina de Planeación",
+    "localidad": "Teusaquillo",
+    "lat": 4.6496677,
+    "lon": -74.1019179239185,
+    "id": "C14",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Varios Aprovechables"
+    ]
+  },
+  {
+    "nombre": "Secretaría de Gobierno",
+    "direccion": "Calle 11 No. 8-17",
+    "localidad": "Candelaria",
+    "lat": 4.5952455,
+    "lon": -74.06833925599007,
+    "id": "C15",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Peligrosos Varios",
+      "Residuos Especiales"
+    ]
+  },
+  {
+    "nombre": "Secretaría Distrital de Ambiente",
+    "direccion": "Avenida Caracas No. 54 - 38",
+    "localidad": "Chapinero",
+    "lat": 4.6416979,
+    "lon": -74.0659037,
+    "id": "C16",
+    "acepta": [
+      "Peligrosos Varios",
+      "No Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "SENA (Paloquemao)",
+    "direccion": "Calle 15 No. 31 - 42",
+    "localidad": "Puente Aranda",
+    "lat": 4.6147784,
+    "lon": -74.1145812,
+    "id": "C17",
+    "acepta": []
+  },
+  {
+    "nombre": "Supercade 20 de Julio",
+    "direccion": "Carrera 5A # 30D - 20 Sur",
+    "localidad": "San Cristóbal",
+    "lat": 4.5660231499999995,
+    "lon": -74.09717872211914,
+    "id": "C18",
+    "acepta": [
+      "Peligrosos Varios",
+      "No Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Supercade Américas",
+    "direccion": "Avenida Carrera 86 No. 43-55 Sur",
+    "localidad": "Kennedy",
+    "lat": 4.62817665,
+    "lon": -74.17313858675735,
+    "id": "C19",
+    "acepta": [
+      "Residuos de Construcción",
+      "Peligrosos Varios",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Orgánicos de Comida"
+    ]
+  },
+  {
+    "nombre": "Supercade Bosa",
+    "direccion": "Av. Calle 57 R Sur # 72 D - 12",
+    "localidad": "Bosa",
+    "lat": 4.6295294,
+    "lon": -74.18454319223568,
+    "id": "C20",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Residuos de Construcción",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Supercade CAD",
+    "direccion": "Av. Carrera 30 No. 25-90",
+    "localidad": "Teusaquillo",
+    "lat": 4.6254364,
+    "lon": -74.08117285008109,
+    "id": "C21",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Peligrosos Varios",
+      "Residuos Especiales"
+    ]
+  },
+  {
+    "nombre": "Supercade Calle 13",
+    "direccion": "Calle 13 # 37-35",
+    "localidad": "Puente Aranda",
+    "lat": 4.619138,
+    "lon": -74.097571,
+    "id": "C22",
+    "acepta": [
+      "Residuos de Construcción",
+      "Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Supercade Movilidad",
+    "direccion": "Calle 13 # 37-35",
+    "localidad": "Puente Aranda",
+    "lat": 4.61909225,
+    "lon": -74.09827709857976,
+    "id": "C23",
+    "acepta": [
+      "Varios Aprovechables",
+      "No Aprovechables",
+      "Residuos de Construcción"
+    ]
+  },
+  {
+    "nombre": "Supercade Suba",
+    "direccion": "Avenida Calle 145 # 103B - 90",
+    "localidad": "Suba",
+    "lat": 4.74737225,
+    "lon": -74.0951469645539,
+    "id": "C24",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Peligrosos Varios",
+      "Residuos Especiales",
+      "Residuos Voluminosos"
+    ]
+  },
+  {
+    "nombre": "UAESP",
+    "direccion": "Calle 52 No. 13-64, piso 3",
+    "localidad": "Chapinero",
+    "lat": 4.6572183,
+    "lon": -74.0464327,
+    "id": "C25",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Plástico",
+      "Residuos de Construcción"
+    ]
+  },
+  {
+    "nombre": "Colegio Ciudadela El Porvenir",
+    "direccion": "Calle 52 Sur No. 97C - 35",
+    "localidad": "Bosa",
+    "lat": 4.639325934152031,
+    "lon": -74.18297683591835,
+    "id": "C26",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Varios Aprovechables"
+    ]
+  },
+  {
+    "nombre": "Casa de la Participación de Bosa (Alcaldía Local)",
+    "direccion": "Carrera 80K No. 61 - 28",
+    "localidad": "Bosa",
+    "lat": 4.6108954,
+    "lon": -74.18525847924471,
+    "id": "C27",
+    "acepta": []
+  },
+  {
+    "nombre": "Colegio Atanasio Girardot (IED)",
+    "direccion": "Calle 14 Sur No. 28 - 16",
+    "localidad": "Antonio Nariño",
+    "lat": 4.59457695,
+    "lon": -74.10441341551177,
+    "id": "C28",
+    "acepta": []
+  },
+  {
+    "nombre": "Alcaldía Local de Rafael Uribe Uribe",
+    "direccion": "Calle 32 Sur 23-62",
+    "localidad": "Rafael Uribe",
+    "lat": 4.5733208,
+    "lon": -74.1220602,
+    "id": "C29",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Residuos de Construcción"
+    ]
+  },
+  {
+    "nombre": "Centro Comercial Titán Plaza (entrada)",
+    "direccion": "Carrera 72 N° 80-94, Av. Calle 80 # 80-94 - Piso 3 Entrada 3",
+    "localidad": "Engativá",
+    "lat": 4.6960188,
+    "lon": -74.08654,
+    "id": "C30",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "CAD - Secretaría Distrital de Planeación",
+    "direccion": "AK 30 25-90",
+    "localidad": "Teusaquillo",
+    "lat": 4.625325784324624,
+    "lon": -74.08163215157347,
+    "id": "C31",
+    "acepta": []
+  },
+  {
+    "nombre": "Centro Comercial Panamá",
+    "direccion": "DG 182 # 20-91",
+    "localidad": "Usaquén",
+    "lat": 4.7578566,
+    "lon": -74.04445545199613,
+    "id": "C32",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "Secretaría de Integración Social - CDC Bosa - Paz Porvenir",
+    "direccion": "CR 100 N 52 - 24 Sur",
+    "localidad": "Bosa",
+    "lat": 4.642971193422045,
+    "lon": -74.18813931877136,
+    "id": "C33",
+    "acepta": []
+  },
+  {
+    "nombre": "Centro Comercial Bulevar",
+    "direccion": "Av. Kra 58 No. 127-59",
+    "localidad": "Suba",
+    "lat": 4.711445899999999,
+    "lon": -74.07109996691543,
+    "id": "C34",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Medicamentos Vencidos",
+      "Plástico"
+    ]
+  },
+  {
+    "nombre": "Diver Plaza Centro Comercial",
+    "direccion": "Tv 99 bis N° 70 a 89 ubicación primer piso frente almacén CEBA",
+    "localidad": "Engativá",
+    "lat": 4.71256475,
+    "lon": -74.1403973544584,
+    "id": "C35",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "Humedal Santa María del Lago",
+    "direccion": "Kr 76 # 75B-02",
+    "localidad": "Engativá",
+    "lat": 4.6944937499999995,
+    "lon": -74.09472787164717,
+    "id": "C36",
+    "acepta": [
+      "Orgánicos de Comida"
+    ]
+  },
+  {
+    "nombre": "Parque Mirador de Los Nevados",
+    "direccion": "Carrera 86A No. 145-50",
+    "localidad": "Suba",
+    "lat": 4.74226735,
+    "lon": -74.08004112314208,
+    "id": "C38",
+    "acepta": [
+      "Orgánicos de Comida",
+      "No Aprovechables"
+    ]
+  },
+  {
+    "nombre": "El Retiro Centro Comercial",
+    "direccion": "Calle 82 # 11-75 Sótano 2",
+    "localidad": "Chapinero",
+    "lat": 4.6603208,
+    "lon": -74.0535638,
+    "id": "C39",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Peligrosos Varios",
+      "Varios Aprovechables"
+    ]
+  },
+  {
+    "nombre": "Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER",
+    "direccion": "Diagonal 47 # 77A - 09 Interior 11",
+    "localidad": "Engativá",
+    "lat": 4.675224125966197,
+    "lon": -74.11344226143704,
+    "id": "C40",
+    "acepta": [
+      "Todo tipo de residuos"
+    ]
+  },
+  {
+    "nombre": "Edificio Centro Comercial Centrolandia 1",
+    "direccion": "Calle 11 # 11 - 39",
+    "localidad": "Santa Fe",
+    "lat": 4.5952455,
+    "lon": -74.06833925599007,
+    "id": "C41",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Varios Aprovechables",
+      "Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Regina 11 SAS",
+    "direccion": "Calle 13 # 68D-84",
+    "localidad": "Fontibón",
+    "lat": 4.6732943,
+    "lon": -74.1447464,
+    "id": "C42",
+    "acepta": [
+      "Residuos Domésticos",
+      "Residuos Industriales",
+      "Residuos Agrícolas",
+      "Residuos Comerciales",
+      "Residuos de Construcción",
+      "Residuos Sanitarios"
+    ]
+  },
+  {
+    "nombre": "Parque Ecológico Distrital de Montaña",
+    "direccion": "Calle 65 Sur con Carrera 4C",
+    "localidad": "Usme",
+    "lat": 4.53965465204791,
+    "lon": -74.09749047459086,
+    "id": "C43",
+    "acepta": []
+  },
+  {
+    "nombre": "Aula Ambiental Soratama",
+    "direccion": "Carrera 2 Este # 166A-42",
+    "localidad": "Usaquén",
+    "lat": 4.74257975,
+    "lon": -74.01306317552033,
+    "id": "C44",
+    "acepta": [
+      "Residuos Sólidos Varios"
+    ]
+  },
+  {
+    "nombre": "Milenio Plaza Centro Comercial",
+    "direccion": "Av. Ciudad de Cali No. 42 B - 51 Sur",
+    "localidad": "Kennedy",
+    "lat": 4.630615199999999,
+    "lon": -74.16897463650318,
+    "id": "C45",
+    "acepta": [
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Medicamentos Vencidos",
+      "Plástico"
+    ]
+  },
+  {
+    "nombre": "Universidad Libre Sede Bosque Popular",
+    "direccion": "Carrera 70 # 53-40",
+    "localidad": "Engativá",
+    "lat": 4.66614515,
+    "lon": -74.10205083362224,
+    "id": "C46",
+    "acepta": [
+      "Residuos Sólidos Varios",
+      "Residuos de Aparatos Eléctricos y Electrónicos (RAEE)",
+      "Plástico"
+    ]
+  },
+  {
+    "nombre": "Secretaría Distrital de Salud",
+    "direccion": "Carrera 32 # 12 - 81",
+    "localidad": "Puente Aranda",
+    "lat": 4.6160033,
+    "lon": -74.0940718,
+    "id": "C47",
+    "acepta": [
+      "No Peligrosos Varios",
+      "Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Alcaldía Local de San Cristóbal",
+    "direccion": "Calle 22 Sur No. 1 - 40 Este Sede Administrativa",
+    "localidad": "San Cristóbal",
+    "lat": 4.5698236,
+    "lon": -74.0864244,
+    "id": "C48",
+    "acepta": [
+      "Orgánicos de Comida",
+      "Varios Aprovechables",
+      "Residuos de Construcción",
+      "Residuos Voluminosos"
+    ]
+  },
+  {
+    "nombre": "Altavista Centro Comercial PH",
+    "direccion": "Cra 1 No 65 D-58 Sur - Zona A",
+    "localidad": "Usme",
+    "lat": 4.53232715,
+    "lon": -74.11808992350801,
+    "id": "C49",
+    "acepta": []
+  },
+  {
+    "nombre": "Alcaldía Local De Teusaquillo",
+    "direccion": "Calle 40 # 20 - 38, Sede Casa de la participación",
+    "localidad": "Teusaquillo",
+    "lat": 4.6293454,
+    "lon": -74.0730563,
+    "id": "C50",
+    "acepta": [
+      "Varios Aprovechables"
+    ]
+  },
+  {
+    "nombre": "IDIPRÓN",
+    "direccion": "Calle 61 No. 7-78",
+    "localidad": "Chapinero",
+    "lat": 4.6466001,
+    "lon": -74.0611374,
+    "id": "C51",
+    "acepta": [
+      "Peligrosos Varios",
+      "Residuos Especiales"
+    ]
+  },
+  {
+    "nombre": "Instituto Para La Economía Social - IPES",
+    "direccion": "Cra. 9 #10-59, Centro, Bogotá",
+    "localidad": "Chapinero",
+    "lat": 4.5992221869,
+    "lon": -74.07732054760777,
+    "id": "C52",
+    "acepta": []
+  },
+  {
+    "nombre": "COLDEPORTES",
+    "direccion": "Carrera 68 # 55-65 Calle 63 # 59A-06",
+    "localidad": "Engativá / Barrios Unidos",
+    "lat": 4.6643895,
+    "lon": -74.074969,
+    "id": "C53",
+    "acepta": [
+      "Residuos Domésticos",
+      "Residuos Industriales",
+      "Residuos Agrícolas",
+      "Residuos Comerciales",
+      "Residuos de Construcción"
+    ]
+  },
+  {
+    "nombre": "UMHES Tunal",
+    "direccion": "Carrera 20 # 47B - 35 Sur",
+    "localidad": "Tunjuelito",
+    "lat": 4.56997795,
+    "lon": -74.1395523468016,
+    "id": "C54",
+    "acepta": [
+      "Varios Aprovechables"
+    ]
+  },
+  {
+    "nombre": "UMHES Meissen",
+    "direccion": "Calle 60 G Sur # 18 A bis - 09",
+    "localidad": "Ciudad Bolívar",
+    "lat": 4.5658158,
+    "lon": -74.1617918,
+    "id": "C55",
+    "acepta": [
+      "Residuos Domésticos",
+      "Residuos Industriales",
+      "Residuos Agrícolas",
+      "Residuos Comerciales",
+      "Residuos de Construcción"
+    ]
+  },
+  {
+    "nombre": "Supercade Engativá",
+    "direccion": "TV 113B # 66 - 54",
+    "localidad": "Engativá",
+    "lat": 4.70886475,
+    "lon": -74.13587683735588,
+    "id": "C56",
+    "acepta": [
+      "Varios Aprovechables",
+      "Peligrosos Varios"
+    ]
+  },
+  {
+    "nombre": "Secretaría General - Alcaldía Mayor de Bogotá",
+    "direccion": "Carrera 8 No. 10 - 65",
+    "localidad": "Candelaria",
+    "lat": 4.5939365,
+    "lon": -74.07693767431819,
+    "id": "C57",
+    "acepta": []
+  },
+  {
+    "nombre": "Caja de Retiro de las Fuerzas Militares - CREMIL",
+    "direccion": "Carrera 10 # 27-00 Edificio Bachué 2 Piso",
+    "localidad": "Santa Fe",
+    "lat": 4.6515371,
+    "lon": -74.054286,
+    "id": "C58",
+    "acepta": []
+  },
+  {
+    "nombre": "Instituto Colombiano de Bienestar Familiar - Seccional CMARCA",
+    "direccion": "Carrera 47 No. 91 - 74",
+    "localidad": "Barrios Unidos",
+    "lat": 4.680148846221828,
+    "lon": -74.06038875923925,
+    "id": "C59",
+    "acepta": []
+  },
+  {
+    "nombre": "Centro Comercial Santafé",
+    "direccion": "Calle 185 No. 45 - 3",
+    "localidad": "Suba",
+    "lat": 4.762241749999999,
+    "lon": -74.04640923658519,
+    "id": "C60",
+    "acepta": []
+  }
+]

@@ -1,0 +1,261 @@
+    La Academia
+	Suba
+	Prados Del Salitre
+	Rincon De Santa Ines
+	Guaymaral
+	San Francisco
+	Conejera
+	Santa Isabel
+	Suba Centro
+	San Jose De Bavaria
+	Gibraltar
+	Tuna Alta
+	Guicani
+	Tuna Baja
+	Mirandela
+	Turingia
+	Nueva Zelandia
+	Vereda Suba Cerros
+	Oikos
+	Villa Del Campo
+	San Felipe
+	Villa Esperanza
+	Villa Hermosa
+	Santa Catalina
+	Villa Susana
+	Tejares Del Norte
+	Villa Nova
+	El Rincon
+	Alcaparros
+	Villa Del Prado
+	Almirante Colon
+	Villa Lucy
+	Almonacid
+	Altos De Chozica
+	Britalia
+	Altos De La Esperanza
+	Britalia San Diego
+	Amberes
+	Calima Norte
+	Antonio Granados
+	Cantagallo
+	Arrayanes
+	Cantalejo
+	Aures
+	El Paraiso De Los 12 Apostoles
+	Bochalema
+	Gilmar
+	Catalina
+	Granada Norte
+	Ciudad Hunza
+	Granjas De Namur
+	Costa Azul
+	La Chocita
+	Costa Rica
+	Los Eliseos
+	El Aguinaldo
+	Pijao De Oro
+	El Arenal
+	Portales Del Norte
+	El Carmen
+	San Ciprano
+	El Cerezo
+	Villa Delia
+	El Condor
+	Villa Delia-britalia Norte
+	El Jordan La Esperanza
+	Vista Bella
+	El Poa
+	El Naranjal
+	El Prado
+	Alcala
+	El Ocal
+	Atabanza
+	El Palmar
+	Bernal Y Forero
+	El Portico
+	Cacigua
+	El Progreso
+	Canodromo
+	El Refugio De Suba
+	La Sultana
+	Ciudadela Cafam
+	Libertadores
+	El Rubi
+	Los Prados De La Sultana
+	El Tabor
+	Madeira
+	Gloria Lara De Echeverri
+	Manuela Arluz
+	Guillermo Nuñez
+	Mazuren
+	Jaime Bermeo
+	Niza IX
+	Japon
+	Prado Pinzon
+	Java II Sector
+	Prado Sur
+	La Aguadita
+	Prado Veraniego
+	La Alameda
+	Prado Veraniego Norte
+	La Aurora
+	Prado Veraniego Sur
+	La Chucua
+	San Jose De Spring
+	La Esmeralda
+	San Jose Del Prado
+	La Esperanza
+	Santa Helena
+	La Estanzuela
+	Tarragona
+	La Flor
+	Tierra Linda
+	La Flora
+	Victoria Norte
+	La Manuelita
+	Villa Morena
+	La Palma
+	La Trinitaria
+	La Alhambra
+	Alhambra
+	Lago De Suba
+	Batan
+	Las Flores
+	El Recreo De Los Frailes
+	Lombardia
+	Estoril
+	Los Arrayanes
+	Ilarco
+	Los Naranjos
+	Malibu
+	Los Nogales
+	Monaco
+	Naranjos Altos
+	Pasadena
+	Nuevo Corinto
+	Puente Largo
+	Palma Aldea
+	Potrerillo
+	Casa Blanca Suba
+	Atenas
+	Potrerillos De Suba
+	Calatayud
+	Prados De Santa Barbara
+	Casa Blanca I
+	Puerta Del Sol
+	Casa Blanca II
+	Rincon De Suba
+	Casa Blanca Sec El Plan
+	Rincon El Condor
+	Casa Blanca Sec La Gruta
+	Rincon Escuela
+	Riobamba
+	Del Monte
+	Rodrigo Lara Bonilla
+	El Velero
+	San Cayetano
+	Escuela De Carabineros
+	San Isidro Norte
+	San Jorge
+	Niza
+	Calatrava
+	San Miguel Tibabuyes
+	Campania
+	San Pedro
+	Ciudad Jardin Norte
+	Santa Ana De Suba
+	La Colina Campestre
+	Santa Barbara Tibabuyes
+	Colinas De Suba
+	Santa Ines - Santa Helena
+	Cordoba
+	Taberin
+	Covadonga
+	Telecom Arrayanes
+	Gratamira
+	Teusaquillo De Suba
+	Iberia
+	Tibabuyes
+	Lagos De Cordoba
+	Villa Alexandra
+	Las Villas
+	Villa Catalina
+	Lindaraja
+	Villa Elisa
+	Villa Maria
+	Niza Norte
+	Villas Del Rincon
+	Niza Suba
+	Niza VIII
+	Prado Jardin
+	Provenza
+	Berlin
+	Rincon De Iberia
+	Bilbao
+	Sotileza
+	Cañiza I,II Y III
+	Carolina II Y III
+	La Floresta
+	Andes Norte
+	El Cedro
+	Club De Los Lagartos
+	Compartir
+	Coasmedas
+	La Gaitana
+	Julio Florez
+	La Isabela
+	La Alborada
+	Lisboa
+	La Floresta Norte
+	Los Nogales De Tibabuyes
+	Morato
+	Miramar
+	Nuevo Monterrey
+	Nueva Tibabuyes
+	Pontevedra
+	Nuevo Corinto Sector E
+	Potosi
+	Santa Rosa
+	Rincon De Boyaca
+	Asmedas
+	Sabana De Tibabuyes
+	Teusaca
+	San Carlos De Suba
+	San Carlos De Tibabuyes
+	Acacias
+	San Pedro De Tibabuyes
+	Alaska
+	Santa Cecilia
+	Alcazar De Suba
+	Santa Rita
+	Almendros Norte
+	Tibabuyes Universal
+	Alto De La Toma
+	Toscana
+	Bosques De San Jorge
+	Vereda Suba Rincon
+	Campanela
+	Vereda Tibabuyes
+	El Pencil Barrio El Salitre
+	Verona
+	El Pinar
+	Villa Cindy
+	El Pino
+	Villa De Las Flores
+	Villa Gloria
+	El Salitre
+	Villa Gloria I
+	Java
+	La Campiña
+	La Fontana
+	Las Orquideas
+	Londres
+	Miraflores
+	Monarcas
+	Navetas
+	Pinar De Suba
+	Pinos De Lombardia
+	Portal De Las Mercedes
+	Pradera De Suba
+	Prados De Suba

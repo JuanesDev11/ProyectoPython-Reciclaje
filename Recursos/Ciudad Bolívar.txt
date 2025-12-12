@@ -1,0 +1,252 @@
+    El Mochuelo
+	Central De Mezclas
+	El Tesoro
+	Acapulco I
+	Las Manas
+	Arabia
+	Mochuelo Oriental
+	Bogota Sector Tequendama
+	Vereda El Pedregal - La Lira
+	Bogota Sur- La Esperanza
+	Villa Jaqui
+	Buenos Aires
+	Buenos Aires Ii
+	Buenos Aires Iii Sector
+	Monteblanco
+	Barranquitos
+	Casa De Teja
+	Brazuelos Santo Domingo
+	Cedritos Del Sur
+	Esmeralda
+	Divino Niño
+	Lagunitas
+	El Consuelo
+	Paticos
+	El Minuto De Maria
+	El Mochuelo Ii
+	El Recuerdo Sur
+	El Reflejo Ii
+	Arborizadora
+	Urbanizacion Guaitiquia
+	El Tesorito
+	Arborizadora Baja
+	Atlanta
+	Eltrigal
+	Coruña
+	Florida Sur Alto
+	El Chircal Sur
+	Ines Elvira
+	El Esquinero
+	La Cumbre
+	La Playa
+	Los Duques
+	La Playa Ii
+	Minuto De Maria
+	Madelena
+	Monterrey
+	Rafel Escamilla
+	Ocho De Diciembre
+	Santa Helena
+	Parcelacion Bogota
+	Santa Rosa Sur
+	Potreritos
+	Urbanizacion Protecho Bogota
+	Quiba
+	Urbanizacion Atlanta
+	Quiba Urbano
+	Urbanizacion Casa Larga
+	Republica De Venezuela
+	Urbanizacion La Coruña
+	Republica Del Canada
+	Villa Helena
+	Rincon Del Diamante
+	San Joaquin El Vaticano
+	San Joaquin Vaticano-galpon
+	San Francisco
+	Acacia Iii Parte Baja
+	San Joaquin Vaticano-vergel
+	Acacias Sur
+	San Rafael Sur
+	Candelaria La Nueva
+	Sotavento
+	Colmena
+	Urbanizacion Buena Vista
+	Colmena Iii
+	Urbanizacion Cerros Del Sur
+	Gibraltar I Y Ii
+	Urbanizacion Chicala
+	Juan J. Rondon - La Casona
+	Urbanizacion El Limonar
+	Juan Jose Rondon
+	Urbanizacion Mirador De San Carlos
+	Las Acacias
+	Urbanizacion Urapanes Del Sur
+	Millan Los Sauces
+	Villa Diana Lopez
+	Puerta Al Llano
+	Villas De San Joaquin
+	San Fernando
+	San Luis
+	Ismael Perdomo
+	Bella Estancia
+	Santa Ines La Acacia
+	Barlovento
+	Sauces - Hortalizas- Recuerdo
+	Bonanza Sur
+	Caracoli
+	Villas De Bolivar
+	Casa Loma Ii
+	Casagrande
+	Casaloma
+	Lucero
+	Acacia Iv
+	Casavianca
+	Alfa
+	Conjunto Residencial La Valvanera
+	Altos De Jalisco
+	Cooperativa Ismael Perdomo
+	Alvaro Bernal Segura
+	El Cerro Del Diamante
+	Bella Flor
+	El Ensueño
+	Bella Flor Sur
+	El Peñon Del Cortijo
+	Bella Vista Lucero Alto
+	El Porvenir De La Estancia
+	Brisas Del Volador
+	El Porvenir Ii Etapa
+	Buenavista Sector A
+	El Porvenir Zona C
+	Ciudad Milagros
+	El Rincon Del Porvenir
+	Compartir
+	El Rosal
+	Cordillera Sur
+	Espinos I
+	Domingo Lain I
+	Espinos Iii Sector
+	Domingo Lain Ii - El Bosque
+	Galicia
+	Domingo Lain Iii
+	El Bosque
+	La Carbonera
+	El Castillo
+	La Carbonera Ii
+	El Mirador
+	La Estancia
+	El Paraiso
+	La Primavera
+	El Satelite
+	La Union - Divino Niño
+	El Triunfo Sur
+	Los Tres Reyes - I Etapa
+	Estrella Del Sur
+	Maria Cano
+	Florida Del Sur
+	Mirador De La Estancia
+	Gibraltar Sur
+	Mirador De La Primavera
+	Peñon Del Cortijo Iii Sector
+	Juan Pablo Ii
+	Perdomo Alto
+	La Alameda
+	Primavera Sur-occ.
+	La Alameda Ii Sector
+	Proyecto Rafael Escamilla
+	La Cabaña
+	Rincon De Galicia
+	La Escala Iii
+	Rincon De La Estancia
+	La Esmeralda Sur
+	Rincon De La Valvanera
+	La Estrella Sector Lagos
+	San Antonio Del Mirador
+	La Torre
+	San Isidro
+	Las Delicias Del Sur
+	San Isidro Ii
+	Las Manitas
+	San Isidro Sector Carboneras
+	Las Manitas Ii Sector
+	San Isidro Sector Cerrito I
+	Los Alpes
+	San Isidro Sector Cerrito Ii
+	Los Andes Sector 5 Nutibara
+	San Isidro Sector Cerrito Iii
+	Lucero Alto
+	San Rafael Del Alto De La Estancia
+	Lucero Bajo Corporacion San Isidro
+	Santa Viviana
+	Lucero Bajo Sect. La Conquista
+	Santa Viviana - Sect.vista Hermosa
+	Lucero Medio
+	Santo Domingo
+	Lucero Sur Bajo
+	Sierra Morena
+	Marandu
+	Tres Reyes Ii Sector
+	Meissen
+	Urb. Balmoral Rincon De La Valvanera
+	Mexico
+	Urb. El Arroyuelo-predio El Almacen
+	Mirador Nutibara
+	Urb. El Ensueño
+	Naciones Unidas - Chaparro
+	Urb. Rincon De La Valvanera Mz.7
+	Naciones Unidas - Sta Rosa
+	Urbanizacion Balmoral Ii
+	Nueva Colombia
+	Urbanizacion Barlovento
+	Rocio Altos Del Sur
+	Urbanizacion Calabria
+	San Luis Altos De Jalisco
+	Urbanizacion Galicia
+	Tabor-altaloma
+	Urbanizacion India Catalina
+	Tierra Linda
+	Urbanizacion La Estancia
+	Urbanizacion Compartir
+	Urbanizacion La Llanada
+	Urbanizacion El Preciso
+	Urbanizacion La Riviera Del Sur
+	Urbanizacion Kalamary
+	Urbanizacion Las Huertas
+	Urbanizacion La Alameda
+	Urbanizacion Peñon Del Cortijo
+	Urbanizacion La Escala
+	Urbanizacion Las Quintas Del Sur
+	Urbanizcion La Serrania Del Sur
+	Jerusalen
+	Arborizadora Alta
+	Villa Gloria
+	Bellavista
+	Villa Gloria-las Manitas
+	Empresa Comunitaria Manuela Beltran
+	Villas Del Diamante
+	Villas Del Progreso
+	Vista Hermosa
+	Jerusalen Sector Bellavista - La Y
+	Vista Hermosa Mz.77a,79a,81a,82,82a,84a
+	Jerusalen Sector El Plan
+	Vista Hermosa Sector Capri
+	Jerusalen Sector La Isla
+	Vista Hermosa Sector San Carlos Y El Triangulo
+	Jerusalen Sector Las Brisas
+	Jerusalen Sector Media Loma
+	Jerusalen Sector Nueva Argentina
+	Jerusalen Sector Paraiso
+	Jerusalen Sector Plan Canteras
+	Jerusalen Sector Potosi
+	Jerusalen Sector Pradera - La Esperanza
+	Jerusalen Sector Santa Rosita - Las Vegas
+	Jerusalen Sector Tanque Laguna
+	La Pradera
+	Las Brisas
+	Las Vegas De Potosi
+	Potosi
+	Urb. Bosques De Candelaria
+	Urb. Candelaria La Nueva Ii Sector
+	Urbanizacion La Milagrosa
+	Verona
+	Villa Candelaria Antes San Simon I, Ii Etapa
+	Villas de Bolivar

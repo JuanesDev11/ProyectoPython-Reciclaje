@@ -1,0 +1,177 @@
+
+Centro Comercial 93
+Tipo: Plástico, Pilas y Baterías, Bombillas y Luminarias, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Medicamentos Vencidos
+
+Centro Comercial Centro Mayor
+Tipo: Aceite de Cocina Usado, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Pilas y Baterías, Envases de Insecticidas, Bombillas y Luminarias, Plástico
+
+Centro Comercial Hayuelos
+Tipo: Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Pilas y Baterías, Envases de Insecticidas, Bombillas y Luminarias, Plástico, Medicamentos Vencidos, Tetra Pak, Textiles, Papel y Cartón, Plástico, Metales, Vidrio, Metales
+
+Centro Comercial Plaza de las Américas
+Tipo: Orgánicos de Comida, Varios Aprovechables, Pilas y Baterías, Bombillas y Luminarias, Plástico, Envases de Insecticidas, Aceite de Cocina Usado, Residuos de Aparatos Eléctricos y Electrónicos (RAEE)
+
+Centro Comercial Titán Plaza
+Tipo: Todo tipo de residuos
+
+Centro Comercial Unilago de Occidente
+Tipo: Papel y Cartón, Vidrio, Plástico, Metales, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Orgánicos de Comida
+
+Centro Comercial Unilago
+Tipo: Varios Aprovechables, Orgánicos de Comida, Aceite de Cocina Usado
+
+Dile Tunjuelito
+Tipo: Varios Aprovechables, Residuos Sanitarios, Residuos Voluminosos
+
+Gaseosa LUX
+Tipo: Peligrosos Varios, No Peligrosos Varios
+
+General Motors Colmotores
+Tipo: Peligrosos Varios, No Peligrosos Varios
+
+INDUSEL
+Tipo: Residuos Domésticos, Residuos Industriales, Residuos Agrícolas, Residuos Comerciales, Residuos de Construcción, Residuos Sanitarios
+
+MEXICHEM-PAVCO
+Tipo: Plástico, Peligrosos Varios, Residuos de Construcción
+
+RCN
+Tipo: Todo tipo de residuos
+
+Secretaria de Educación
+Tipo: Orgánicos de Comida, Varios Aprovechables
+
+Secretaria de Gobierno
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos Especiales
+
+Secretaria Distrital de ambiente
+Tipo: Peligrosos Varios, No Peligrosos Varios
+
+SENA(Paloquemao)
+Tipo: Residuos Industriales
+
+Supercade 20 de julio
+Tipo: Peligrosos Varios, No Peligrosos Varios
+
+Supercade Américas
+Tipo: Residuos de Construcción, Peligrosos Varios, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Orgánicos de Comida
+
+Supercade Bosa
+Tipo: Residuos Sólidos Varios, Residuos de Construcción, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Peligrosos Varios
+
+Supercade CAD
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos Especiales
+
+Supercade Calle 13
+Tipo: Residuos de Construcción, Peligrosos Varios
+
+Supercade Movilidad
+Tipo: Varios Aprovechables, No Aprovechables, Residuos de Construcción
+
+Supercade Suba
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos Especiales, Residuos Voluminosos
+
+UAESP
+Tipo: Orgánicos de Comida, Plástico, Residuos de Construcción
+
+Colegio Ciudadela El porvenir
+Tipo: Orgánicos de Comida, Varios Aprovechables
+
+Casa de la participación de Bosa(Alcaldía local)
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos Domésticos
+
+Colegio Atanasio Girardot(IED)
+Tipo: Varios Aprovechables, No Aprovechables, Orgánicos de Comida
+
+Alcaldía Local de Rafael Uribe Uribe
+Tipo: Residuos Sólidos Varios, Residuos de Construcción
+
+CAD- Secretaria distrital de planeación
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos Especiales
+
+Centro comercial Panamá
+Tipo: Todo tipo de residuos
+
+Secretaria de integración social-CDC Bosa- Paz porvenir
+Tipo: Varios Aprovechables, Peligrosos Varios
+
+Centro comercial Bulevar
+Tipo: Orgánicos de Comida, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Medicamentos Vencidos, Plástico
+
+Diver Plaza Centro Comercial
+Tipo: Todo tipo de residuos
+
+Humedal Santa Maria del lago
+Tipo: Orgánicos de Comida
+
+Parque Ecologico distrital de montaña entre nubes
+Tipo: Orgánicos de Comida
+
+Parque mirador de los nevados
+Tipo: Orgánicos de Comida, No Aprovechables
+
+El retiro centro comercial
+Tipo: Orgánicos de Comida, Peligrosos Varios, Varios Aprovechables
+
+Instituto distrital de gestión de riesgos y cambio climático
+Tipo: Todo tipo de residuos
+
+Edificio centro comercial centrolandia 1
+Tipo: Orgánicos de Comida, Varios Aprovechables, Peligrosos Varios
+
+Regina 11 SAS
+Tipo: Residuos Domésticos, Residuos Industriales, Residuos Agrícolas, Residuos Comerciales, Residuos de Construcción, Residuos Sanitarios
+
+Parque ecológico distrital de montaña
+Tipo: 
+
+Aula ambiental Soratama
+Tipo: Residuos Sólidos Varios
+
+Milenio PLaza Centro Comercial
+Tipo: Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Medicamentos Vencidos, Plástico
+
+Universidad libre sede bosque popular
+Tipo: Residuos Sólidos Varios, Residuos de Aparatos Eléctricos y Electrónicos (RAEE), Plástico
+
+secretaria distrital de salud
+Tipo: No Peligrosos Varios, Peligrosos Varios
+
+alcaldía local de san cristobal
+Tipo: Orgánicos de Comida, Varios Aprovechables, Residuos de Construcción, Residuos Voluminosos
+
+alcaldía centro comercial ph
+Tipo: Residuos Sólidos Varios, Peligrosos Varios, Residuos de Aparatos Eléctricos y Electrónicos (RAEE)
+
+alcaldía local de Teusaquillo
+Tipo: Varios Aprovechables
+
+IDIPRON
+Tipo: Peligrosos Varios, Residuos Especiales
+
+Instituto para la economía social-IPES
+Tipo: Orgánicos de Comida, Varios Aprovechables
+
+Coldeportes
+Tipo: Residuos Domésticos, Residuos Industriales, Residuos Agrícolas, Residuos Comerciales, Residuos de Construcción
+
+UMHES Tunal
+Tipo: Varios Aprovechables
+
+UMHES meissen
+Tipo: Residuos Domésticos, Residuos Industriales, Residuos Agrícolas, Residuos Comerciales, Residuos de Construcción
+
+Supercade Engativa
+Tipo: Varios Aprovechables, Peligrosos Varios
+
+Secretaria general- Alcadia mayor de bogota
+Tipo: Varios Aprovechables, No Aprovechables, Residuos de Construcción
+
+Caja de retiro de las fuerzas militares-CREMIL
+Tipo: Peligrosos Varios, Residuos Especiales
+
+instituto colombiano de bienestar familiar-Seccional CMARCE
+Tipo: Orgánicos de Comida, Residuos Sólidos Varios
+
+Centro comercial salitre
+Tipo: Varios Aprovechables, Orgánicos de Comida, Aguas Residuales

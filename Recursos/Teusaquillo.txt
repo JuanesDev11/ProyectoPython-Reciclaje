@@ -1,0 +1,32 @@
+    Banco Central
+	Alfonso Lopez
+	Belalcazar
+	Campin
+	Chapinero Occidental
+	Galerias
+	San Luis
+	Armenia
+	Estrella
+	La Magdalena
+	La Soledad
+	Las Americas
+	Palermo
+	Quesada
+	Santa Teresita
+	Teusaquillo
+	Can
+	El Salitre
+	La Esmeralda
+	Nicolas De Federman
+	Nuevo Campin
+	Pablo Vi
+	Quirinal
+	Rafael Nuñez
+	Acevedo Tejada
+	Cama Vieja
+	Centro Nariño
+	El Recuerdo
+	Gran America
+	Quinta Paredes
+	Ciudad Salitre Sur-Oriental
+	Ciudad Salitre Nor-Oriental
